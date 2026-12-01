@@ -1,6 +1,102 @@
 [
   {
     "来源": "TheBlock",
+    "标题": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+    "链接": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+    "时间": "2026-12-01 05:08"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more",
+    "链接": "https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147",
+    "时间": "2026-12-01 04:30"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+    "链接": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 04:30"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+    "链接": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 00:37"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
+    "链接": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-11-30 23:54"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
+    "链接": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
+    "时间": "2026-11-30 23:50"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+    "链接": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-11-30 22:42"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Mercado Bitcoin restores more trading services after $49M hack",
+    "链接": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-11-30 22:37"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+    "链接": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-11-30 22:16"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide",
+    "链接": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+    "时间": "2026-11-30 22:02"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+    "链接": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-11-30 21:08"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
+    "链接": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
+    "时间": "2026-11-30 19:30"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+    "链接": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-11-30 19:26"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
+    "链接": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
+    "时间": "2026-11-30 18:03"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bitcoin misses tech rally as Anthropic reclaims $100",
+    "链接": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-11-30 17:12"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool",
+    "链接": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105",
+    "时间": "2026-11-30 16:30"
+  },
+  {
+    "来源": "TheBlock",
     "标题": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
     "链接": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
     "时间": "2026-11-30 15:50"
