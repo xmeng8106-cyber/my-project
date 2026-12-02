@@ -1,6 +1,222 @@
 [
   {
     "来源": "TheBlock",
+    "标题": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next",
+    "链接": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
+    "时间": "2026-12-02 02:19"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Amazon enters open-weight AI race with first frontier model, Ergo",
+    "链接": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-02 01:42"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+    "链接": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 23:23"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+    "链接": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 22:25"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Binance admits delay in firing executive over suspicious transfers",
+    "链接": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 22:13"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
+    "时间": "2026-12-01 20:32"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+    "链接": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 20:23"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
+    "链接": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
+    "时间": "2026-12-01 19:38"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Cypherpunk brings Zcash mining home with $8M data center deal",
+    "链接": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 19:26"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+    "时间": "2026-12-01 18:50"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Nvidia CEO faces closed-door congressional panel over China security concerns",
+    "链接": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 17:19"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+    "链接": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 17:09"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "52 Week Lows; Last Bidder Standing",
+    "链接": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
+    "时间": "2026-12-01 16:54"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
+    "链接": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
+    "时间": "2026-12-01 16:45"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
+    "链接": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
+    "时间": "2026-12-01 16:29"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271",
+    "时间": "2026-12-01 16:13"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
+    "链接": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
+    "时间": "2026-12-01 15:44"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Hut 8 signs 18-year, $7.2 billion data center lease with frontier AI lab; stock jumps 12%",
+    "链接": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+    "时间": "2026-12-01 14:46"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "MoonPay’s DFlow launches API to expand tokenized stock trading on Solana",
+    "链接": "https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231",
+    "时间": "2026-12-01 14:46"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million",
+    "链接": "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230",
+    "时间": "2026-12-01 14:19"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research",
+    "链接": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
+    "时间": "2026-12-01 14:00"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "ECB digital euro initiative draws interest from 130 institutions",
+    "链接": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 13:53"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
+    "链接": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 13:30"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies",
+    "链接": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
+    "时间": "2026-12-01 13:05"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Judge backs six-week deadline to return crypto from Binance hack",
+    "链接": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 13:05"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+    "链接": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 12:47"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "‘A complete nothingburger’: Anthropic releases lattice cryptography research, says findings pose no practical threat today",
+    "链接": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
+    "时间": "2026-12-01 12:34"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Bitcoin flirts with $60,000 after worst month since June 2022",
+    "链接": "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213",
+    "时间": "2026-12-01 12:33"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
+    "链接": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 11:51"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+    "链接": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 10:40"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+    "链接": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 09:49"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Las Vegas businessman sentenced to 12 years over $24 million AI-crypto fraud",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207",
+    "时间": "2026-12-01 09:04"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+    "链接": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 08:49"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+    "链接": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-01 08:25"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games",
+    "链接": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
+    "时间": "2026-12-01 06:53"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "House Democrats seek broader prediction market ban for top officials",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
+    "时间": "2026-12-01 06:21"
+  },
+  {
+    "来源": "TheBlock",
     "标题": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
     "链接": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
     "时间": "2026-12-01 05:08"
