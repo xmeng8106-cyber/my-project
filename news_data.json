@@ -1,6 +1,186 @@
 [
   {
     "来源": "Cointelegraph",
+    "标题": "Bitcoin treasury firms split on strategy amid market downturn",
+    "链接": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-07 22:18"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+    "链接": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-07 22:05"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+    "链接": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-07 21:21"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
+    "时间": "2026-12-07 21:01"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
+    "时间": "2026-12-07 20:41"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Kalshi asks Supreme Court to hold off on sports betting case",
+    "链接": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-07 20:21"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+    "链接": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-07 19:56"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
+    "链接": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
+    "时间": "2026-12-07 19:33"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+    "链接": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
+    "时间": "2026-12-07 18:40"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+    "链接": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-07 18:29"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+    "链接": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-07 17:17"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+    "链接": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-07 16:52"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+    "链接": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+    "时间": "2026-12-07 16:46"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
+    "链接": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+    "时间": "2026-12-07 16:30"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
+    "链接": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+    "时间": "2026-12-07 16:17"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
+    "链接": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+    "时间": "2026-12-07 15:38"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
+    "链接": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
+    "时间": "2026-12-07 14:56"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "UK to extend digital securities sandbox to 2032 under Project Athena",
+    "链接": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-07 13:51"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+    "链接": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-07 13:29"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
+    "链接": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+    "时间": "2026-12-07 13:09"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bitcoin’s AI security risks are harder to predict than quantum threats",
+    "链接": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-07 13:08"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+    "链接": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-07 11:38"
+  },
+  {
+    "来源": "吴说区块链",
+    "标题": "WuBlockchain Weekly Outlook | Fed Decision, Dot Plot and CPI Arrive as Broadcom Reports on AI Demand",
+    "链接": "https://wublock.substack.com/p/wublockchain-weekly-outlook-fed-decision",
+    "时间": "2026-12-07 11:19"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+    "链接": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+    "时间": "2026-12-07 11:03"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
+    "链接": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-07 10:36"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+    "链接": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+    "时间": "2026-12-07 10:32"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
+    "链接": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+    "时间": "2026-12-07 10:21"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "UK targets near-final tokenized securities framework by mid-2028",
+    "链接": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-07 10:08"
+  },
+  {
+    "来源": "吴说区块链",
+    "标题": "Asia's weekly TOP10 crypto news: South Korea FX Act Takes Effect, SBI Plans Crypto-Backed Loans in 2027 and Top10 News",
+    "链接": "https://wublock.substack.com/p/asias-weekly-top10-crypto-news-south-b77",
+    "时间": "2026-12-06 11:05"
+  },
+  {
+    "来源": "吴说区块链",
+    "标题": "Weekly Project Updates: Solana Sets Quantum-Resistant Upgrade Timeline, Chainlink CCIP Ends Support for 11 Blockchains, BNB Chain Unveils Post-Quantum Security Roadmap, etc",
+    "链接": "https://wublock.substack.com/p/weekly-project-updates-solana-sets",
+    "时间": "2026-12-05 11:10"
+  },
+  {
+    "来源": "Cointelegraph",
     "标题": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
     "链接": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "时间": "2026-12-07 08:40"
