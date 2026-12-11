@@ -1,6 +1,126 @@
 [
   {
     "来源": "Cointelegraph",
+    "标题": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+    "链接": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-11 17:05"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+    "链接": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+    "时间": "2026-12-11 17:00"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+    "链接": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+    "时间": "2026-12-11 15:39"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+    "链接": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-11 13:15"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+    "链接": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+    "时间": "2026-12-11 13:14"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
+    "链接": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-11 12:41"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Ledger says Bitcoin Taproot flaw was patched in November",
+    "链接": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-11 11:52"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+    "链接": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+    "时间": "2026-12-11 11:45"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "THORChain proposal offers nodes a way to turn away illicit funds",
+    "链接": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-11 11:08"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+    "链接": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-11 10:02"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Washington state judge rules Coinbase staking is not a security",
+    "链接": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-11 09:14"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+    "时间": "2026-12-11 09:10"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+    "链接": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+    "时间": "2026-12-11 09:01"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+    "链接": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-11 07:58"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+    "链接": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+    "时间": "2026-12-11 06:00"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+    "链接": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+    "时间": "2026-12-11 05:35"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Anthropic warns it may be unable to stop AI from deploying itself",
+    "链接": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-11 03:51"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
+    "链接": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+    "时间": "2026-12-11 03:06"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+    "链接": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-11 02:43"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Ledger users urged to update devices over Bitcoin Taproot flaw",
+    "链接": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-11 00:11"
+  },
+  {
+    "来源": "Cointelegraph",
     "标题": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
     "链接": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "时间": "2026-12-11 00:55"
