@@ -1,5 +1,215 @@
 [
   {
+    "来源": "Cointelegraph",
+    "标题": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+    "链接": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-11 00:55"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Ledger users warned of potential Bitcoin Taproot security flaw",
+    "链接": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-11 00:11"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
+    "链接": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 23:16"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+    "链接": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 21:29"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "US regulators push ahead with crypto rules before Democrats take control",
+    "链接": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 21:14"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Ethereum weighs greater power for large validators to counter quantum threats",
+    "链接": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 20:52"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
+    "链接": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
+    "时间": "2026-12-10 20:40"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+    "链接": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 19:01"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+    "链接": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+    "时间": "2026-12-10 18:57"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+    "链接": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+    "时间": "2026-12-10 18:41"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+    "链接": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 17:56"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Cagney’s Navra says investors bought and financed AAA-rated onchain bonds in Figure’s $261M HELOC deal",
+    "链接": "https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237",
+    "时间": "2026-12-10 17:40"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
+    "链接": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 17:30"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256",
+    "时间": "2026-12-10 17:28"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
+    "链接": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244",
+    "时间": "2026-12-10 17:15"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Tokenized Treasuries Now Pay More Yield Than Aave",
+    "链接": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
+    "时间": "2026-12-10 17:00"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
+    "链接": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
+    "时间": "2026-12-10 16:58"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+    "链接": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 16:45"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Aptos Labs names new CTO to lead post-quantum push",
+    "链接": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 16:30"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
+    "链接": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+    "时间": "2026-12-10 15:01"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+    "链接": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+    "时间": "2026-12-10 14:00"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Crypto Regulation Explained",
+    "链接": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
+    "时间": "2026-12-10 13:26"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+    "链接": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 13:20"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
+    "链接": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+    "时间": "2026-12-10 13:01"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
+    "链接": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 12:49"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
+    "链接": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
+    "时间": "2026-12-10 12:31"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "US bill targets anonymous access to foreign AI hacking tools",
+    "链接": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 12:06"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+    "链接": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 11:34"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
+    "链接": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 11:11"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Securitize partners with Finstreet, Hanwha to expand tokenization across Middle East and Asia",
+    "链接": "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
+    "时间": "2026-12-10 11:02"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
+    "链接": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
+    "时间": "2026-12-10 10:51"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
+    "链接": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 10:26"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "EU institutions reach digital euro deal, paving way for 2027 pilot",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
+    "时间": "2026-12-10 10:09"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "EU Council and Parliament reach agreement on digital euro rules",
+    "链接": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-10 09:54"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Hong Kong passes crypto tax break bill for private funds and family offices",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
+    "时间": "2026-12-10 09:37"
+  },
+  {
     "来源": "TheBlock",
     "标题": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
     "链接": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
