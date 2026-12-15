@@ -1,5 +1,155 @@
 [
   {
+    "来源": "TheBlock",
+    "标题": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+    "时间": "2026-12-15 15:10"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
+    "链接": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+    "时间": "2026-12-15 13:59"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+    "链接": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+    "时间": "2026-12-15 13:35"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
+    "链接": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+    "时间": "2026-12-15 13:31"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+    "链接": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 13:30"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+    "链接": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 13:17"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm",
+    "链接": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
+    "时间": "2026-12-15 13:00"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Ledger traces private key vulnerability to operating system bug",
+    "链接": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 12:49"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
+    "链接": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+    "时间": "2026-12-15 12:03"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Euroclear, French central bank launch tokenized debt in $322B market",
+    "链接": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 11:39"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+    "链接": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 11:30"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
+    "链接": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+    "时间": "2026-12-15 11:05"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "EU regulator urges crypto users to avoid unauthorized providers",
+    "链接": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 10:57"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
+    "链接": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+    "时间": "2026-12-15 10:18"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+    "链接": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 09:48"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
+    "链接": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+    "时间": "2026-12-15 08:38"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+    "链接": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 07:49"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+    "链接": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+    "时间": "2026-12-15 07:20"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+    "链接": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 05:38"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
+    "链接": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
+    "时间": "2026-12-15 05:11"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "US states sue to block CFTC’s new prediction market rule",
+    "链接": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 01:43"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
+    "时间": "2026-12-14 23:59"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Trezor says more data leaked from Skladon, affecting 114K customers",
+    "链接": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-14 23:39"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Massachusetts top court upholds ban on Kalshi sports contracts",
+    "链接": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-14 22:29"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "US regulator kicks off stablecoin licensing under new federal rules",
+    "链接": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-14 21:51"
+  },
+  {
     "来源": "Cointelegraph",
     "标题": "US disrupts Akira ransomware network following $3M USDT seizure",
     "链接": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
