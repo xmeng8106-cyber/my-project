@@ -1,6 +1,138 @@
 [
   {
     "来源": "TheBlock",
+    "标题": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+    "链接": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+    "时间": "2026-12-16 06:34"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
+    "链接": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
+    "时间": "2026-12-16 05:40"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+    "链接": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-16 04:32"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+    "时间": "2026-12-16 04:23"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+    "时间": "2026-12-16 03:49"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+    "链接": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-16 03:29"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+    "链接": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-16 01:55"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "The quantum sell-off and what’s next for crypto liquid funds",
+    "链接": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
+    "时间": "2026-12-16 01:25"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+    "链接": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 22:02"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
+    "时间": "2026-12-15 21:56"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "WisdomTree secures SEC relief for tokenized ETF shares",
+    "链接": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 21:47"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+    "链接": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 21:10"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bank of England lays out final terms for sterling stablecoins",
+    "链接": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 20:44"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693",
+    "时间": "2026-12-15 20:21"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+    "链接": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 19:10"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+    "链接": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 18:19"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "US producer prices fall less than expected as Bitcoin slides to $44K",
+    "链接": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 18:03"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Google Cloud shuts down blockchain node services amid institutional push",
+    "链接": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-15 17:38"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+    "时间": "2026-12-15 17:37"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
+    "链接": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
+    "时间": "2026-12-15 16:39"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
+    "链接": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+    "时间": "2026-12-15 16:05"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
+    "链接": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
+    "时间": "2026-12-15 16:00"
+  },
+  {
+    "来源": "TheBlock",
     "标题": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
     "链接": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
     "时间": "2026-12-15 15:10"
