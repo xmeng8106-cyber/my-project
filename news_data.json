@@ -1,6 +1,78 @@
 [
   {
     "来源": "TheBlock",
+    "标题": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+    "链接": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+    "时间": "2026-12-17 18:05"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+    "链接": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-17 17:35"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Crypto lobby resets Washington strategy as Democrats take Congress",
+    "链接": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-17 17:12"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+    "链接": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+    "时间": "2026-12-17 17:00"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
+    "链接": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+    "时间": "2026-12-17 16:55"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+    "链接": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+    "时间": "2026-12-17 16:28"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+    "链接": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+    "时间": "2026-12-17 16:20"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
+    "链接": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
+    "时间": "2026-12-17 16:01"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
+    "链接": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
+    "时间": "2026-12-17 15:17"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Kraken parent Payward launches xPO to tokenize shares in private companies",
+    "链接": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+    "时间": "2026-12-17 15:09"
+  },
+  {
+    "来源": "TheBlock",
+    "标题": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
+    "链接": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+    "时间": "2026-12-17 14:00"
+  },
+  {
+    "来源": "Cointelegraph",
+    "标题": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+    "链接": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "时间": "2026-12-17 14:00"
+  },
+  {
+    "来源": "TheBlock",
     "标题": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
     "链接": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
     "时间": "2026-12-17 13:31"
